@@ -1,0 +1,39 @@
+# ─── Dependências ───
+node_modules/
+**/node_modules/
+
+# ─── Segredos / variáveis de ambiente ───
+.env
+**/.env
+*.pem
+*.key
+
+# ─── Banco de dados local (contém dados de usuários e hashes de senha) ───
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+backend/data/*.db
+
+# ─── Expo / build ───
+**/.expo/
+app/dist/
+app/web-build/
+dist/
+build/
+coverage/
+
+# ─── Logs e SO ───
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# ─── Config local de ferramentas ───
+.claude/
+.vscode/
+.idea/
+
+# ─── Pasta acidental (mkdir mal-expandido) ───
+backendsrc{config,controllers,middlewares,routes,services,migrations,utils}/
